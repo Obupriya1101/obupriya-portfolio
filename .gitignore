@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables (contains your real email password — never commit this)
+.env
+
+# Build output
+client/dist/
+
+# Database file (created automatically when the server runs)
+server/portfolio.db
+server/portfolio.db-wal
+server/portfolio.db-shm
+
+# OS / editor junk
+.DS_Store
+*.log
